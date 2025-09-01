@@ -15,7 +15,7 @@ class AddButton extends React.Component {
 
         return (
             <Grid item xs={12}>
-                <Button variant='contained' color='primary' className={classes.root}>
+                <Button variant='contained' color='red' className={classes.root}>
                     <AddCircleIcon fontSize='large' />
                 </Button>
             </Grid>
